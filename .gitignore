@@ -1,9 +1,25 @@
+# Course reference PDFs, local drafts & submission bundles
 agrawal*.pdf
 Fiber optics Project.pdf
 Fiber Optic Project Groups.pdf
+Engineering Economics Project PowerPoint.pdf
 *.zip
+*.docx
+*.pptx
+project_spec.md
+build_word_report.py
+build_presentation.py
+qr_optical_tool.png
+Source_Code/
+
+# Python, Node, environments, secrets & OS artifacts
 __pycache__/
 *.pyc
-project_spec.md
-*.docx
-build_word_report.py
+venv/
+.venv/
+node_modules/
+.next/
+dist/
+.env
+.DS_Store
+Thumbs.db
